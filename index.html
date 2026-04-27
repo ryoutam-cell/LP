@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>スルリム | 次世代のボディデザイン・テクノロジー</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            background-color: #f8fafc;
+            color: #1e293b;
+        }
+        .medical-blue { color: #0284c7; }
+        .bg-medical-blue { background-color: #0284c7; }
+        .bg-gold-gradient {
+            background: linear-gradient(135deg, #b8860b 0%, #e1b12c 50%, #b8860b 100%);
+        }
+        .hero-gradient {
+            background: linear-gradient(120deg, #f0f9ff 0%, #e0f2fe 100%);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 40px;
+            height: 3px;
+            background: #0284c7;
+            margin: 1rem auto;
+        }
+        /* ふんわりした影を追加 */
+        .soft-shadow {
+            box-shadow: 0 20px 40px -10px rgba(2, 132, 199, 0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="fixed w-full z-50 bg-white/70 backdrop-blur-md border-b border-blue-100">
+        <div class="max-w-7xl mx-auto px-4 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <div class="w-10 h-10 bg-medical-blue rounded-lg flex items-center justify-center text-white font-black">S</div>
+                <div class="text-xl font-bold tracking-widest medical-blue">SLIM <span class="text-xs block font-normal text-slate-400">MEDICAL BODY DESIGN</span></div>
+            </div>
+            <a href="#contact" class="bg-medical-blue text-white px-8 py-3 rounded-full text-sm font-bold shadow-lg shadow-blue-200 hover:bg-blue-700 transition-all">
+                無料カウンセリング予約
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient pt-32 pb-20 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 grid lg:grid-cols-2 gap-12 items-center">
+            <div class="relative z-10">
+                <span class="inline-block px-4 py-1 bg-blue-100 text-blue-700 rounded-full text-sm font-bold mb-6">
+                    元アスリート・現役ビジネスマンのためのボディケア
+                </span>
+                <h1 class="text-4xl md:text-5xl font-black leading-tight text-slate-800 mb-8">
+                    「あの頃」を、<br>
+                    科学の力で再定義する。
+                </h1>
+                <p class="text-lg text-slate-600 mb-10 leading-relaxed">
+                    引退後の体型変化は、根性論では解決しません。<br>
+                    15万人が体感した韓国発の独自テクノロジー「スルリム」が、<br>
+                    あなたの身体に眠るキレを呼び覚まします。
+                </p>
+                
+                <div class="flex flex-wrap gap-4">
+                    <div class="glass-card px-6 py-4 rounded-2xl flex flex-col items-center shadow-sm">
+                        <span class="text-blue-600 font-black text-2xl">10 Years</span>
+                        <span class="text-[10px] font-bold text-slate-500 uppercase tracking-widest">無事故の信頼</span>
+                    </div>
+                    <div class="glass-card px-6 py-4 rounded-2xl flex flex-col items-center shadow-sm">
+                        <span class="text-blue-600 font-black text-2xl">150k+</span>
+                        <span class="text-[10px] font-bold text-slate-500 uppercase tracking-widest">症例実績</span>
+                    </div>
+                    <div class="glass-card px-6 py-4 rounded-2xl flex flex-col items-center shadow-sm">
+                        <span class="text-blue-600 font-black text-2xl">Clinical</span>
+                        <span class="text-[10px] font-bold text-slate-500 uppercase tracking-widest">治験検証済み</span>
+                    </div>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="absolute inset-0 bg-blue-200 rounded-full blur-3xl opacity-30 animate-pulse"></div>
+                <img src="https://images.unsplash.com/photo-1599058917233-35f91d1c497e?auto=format&fit=crop&q=80&w=800" alt="爽やかなアスリートのイメージ" class="relative z-10 rounded-[40px] shadow-2xl">
+            </div>
+        </div>
+    </section>
+
+    <!-- Pain Section -->
+    <section class="py-24 bg-white">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="text-center text-3xl font-black section-title mb-16 italic text-slate-800 uppercase tracking-tighter">Problems</h2>
+            <div class="grid gap-8">
+                <div class="flex flex-col md:flex-row gap-6 items-center bg-slate-50 p-8 rounded-3xl border border-slate-100">
+                    <img src="https://images.unsplash.com/photo-1510931073075-4837bb61dd01?auto=format&fit=crop&q=80&w=300" class="w-32 h-32 rounded-full object-cover grayscale opacity-60" alt="悩み">
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">運動を辞めて、代謝が追いつかない</h3>
+                        <p class="text-slate-500">現役時代と同じ食事量を続けて、気づけばお腹まわりが一気に。あの頃の感覚と今の見た目のギャップに戸惑っていませんか？</p>
+                    </div>
+                </div>
+                <div class="flex flex-col md:flex-row gap-6 items-center bg-slate-50 p-8 rounded-3xl border border-slate-100">
+                    <img src="https://images.unsplash.com/photo-1549476464-37392f717541?auto=format&fit=crop&q=80&w=300" class="w-32 h-32 rounded-full object-cover grayscale opacity-60" alt="悩み">
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">落ちない「下半身」の重圧</h3>
+                        <p class="text-slate-500">スクワットで鍛え上げた太い脚。脂肪が重なり、シルエットが崩れてしまった。パンツのサイズが合わないストレスを解消しましょう。</p>
+                    </div>
+                </div>
+                <div class="flex flex-col md:flex-row gap-6 items-center bg-slate-50 p-8 rounded-3xl border border-slate-100">
+                    <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&q=80&w=300" class="w-32 h-32 rounded-full object-cover grayscale opacity-60" alt="悩み">
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">止まらない会食、迫る健康診断</h3>
+                        <p class="text-slate-500">厳しい食事管理は、忙しいビジネスマンには不可能です。会食を楽しみながら、科学的に賢く体型をキープする時代です。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section (画像を優しく修正) -->
+    <section class="py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <span class="text-blue-600 font-bold tracking-widest text-sm uppercase">The Solution</span>
+                <h2 class="text-4xl font-black mt-4">科学が証明した「15分」の休息</h2>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="order-2 lg:order-1">
+                    <div class="space-y-10">
+                        <div class="flex gap-6">
+                            <div class="w-14 h-14 bg-white rounded-2xl shadow-md flex items-center justify-center text-blue-600 font-bold shrink-0">01</div>
+                            <div>
+                                <h4 class="text-xl font-bold mb-2">Korea High-Tech</h4>
+                                <p class="text-slate-500">美容大国・韓国で独自開発された最先端テクノロジー。日本人の体質に合わせて精密にチューニングされています。</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-6">
+                            <div class="w-14 h-14 bg-white rounded-2xl shadow-md flex items-center justify-center text-blue-600 font-bold shrink-0">02</div>
+                            <div>
+                                <h4 class="text-xl font-bold mb-2">Safety First</h4>
+                                <p class="text-slate-500">10年間無事故の運用実績。痛みやダウンタイムがほとんどなく、リラックスした状態で受けていただけます。</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-6">
+                            <div class="w-14 h-14 bg-white rounded-2xl shadow-md flex items-center justify-center text-blue-600 font-bold shrink-0">03</div>
+                            <div>
+                                <h4 class="text-xl font-bold mb-2">Short & Smart</h4>
+                                <p class="text-slate-500">一回わずか15分。着替えも不要で、仕事の合間や移動時間に「賢く休む」だけで理想に近づきます。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="order-1 lg:order-2">
+                    <div class="relative">
+                        <!-- より清潔感があり、リラックスできる空間のイメージに変更 -->
+                        <img src="https://images.unsplash.com/photo-1519824145371-296894a0daa9?auto=format&fit=crop&q=80&w=800" class="rounded-[40px] shadow-2xl border-8 border-white soft-shadow" alt="リラックスできる上質な空間">
+                        <div class="absolute -bottom-6 -left-6 glass-card p-6 rounded-2xl shadow-xl hidden md:block">
+                            <p class="text-blue-600 font-bold text-lg">Stress-Free Care</p>
+                            <p class="text-slate-400 text-xs">痛みを感じにくい、心地よい体験</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefit Section -->
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-center text-4xl font-black mb-16 section-title uppercase tracking-tighter">The New You</h2>
+            <div class="grid md:grid-cols-3 gap-10">
+                <div class="text-center group">
+                    <div class="mb-6 overflow-hidden rounded-3xl shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1519085184947-0888e1cc3b02?auto=format&fit=crop&q=80&w=600" class="w-full h-72 object-cover group-hover:scale-105 transition duration-700" alt="自信">
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">失った自信が戻る</h3>
+                    <p class="text-slate-500 leading-relaxed">鏡の前の自分を再び誇れるように。ジャストサイズのスーツが、あなたの成功をより引き立てます。</p>
+                </div>
+                <div class="text-center group">
+                    <div class="mb-6 overflow-hidden rounded-3xl shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1552581234-26160f608093?auto=format&fit=crop&q=80&w=600" class="w-full h-72 object-cover group-hover:scale-105 transition duration-700" alt="体型維持">
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">無理せず体型維持</h3>
+                    <p class="text-slate-500 leading-relaxed">会食やワインを罪悪感なく楽しむ。ストレスフリーなボディマネジメントを日常に。</p>
+                </div>
+                <div class="text-center group">
+                    <div class="mb-6 overflow-hidden rounded-3xl shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=600" class="w-full h-72 object-cover group-hover:scale-105 transition duration-700" alt="第一印象">
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">圧倒的な第一印象</h3>
+                    <p class="text-slate-500 leading-relaxed">精悍な顔立ちと引き締まった身体。言葉以上に、あなたの自己管理能力を周囲へ示します。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="py-24 bg-slate-900 text-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-1/3 h-full bg-blue-600/10 skew-x-12 translate-x-20"></div>
+        <div class="max-w-4xl mx-auto px-4 text-center relative z-10">
+            <h2 class="text-3xl md:text-5xl font-black mb-10 italic">
+                今すぐ、全盛期のキレを。<br>
+                <span class="text-blue-400">あなたはまだ、進化できる。</span>
+            </h2>
+            
+            <div class="bg-white rounded-3xl p-10 text-slate-900 shadow-2xl">
+                <span class="inline-block px-4 py-1 bg-yellow-100 text-yellow-700 text-xs font-bold rounded-full mb-4 uppercase tracking-wider">Campaign</span>
+                <p class="text-xl font-bold mb-6">ファースト・エクスペリエンス</p>
+                <div class="text-4xl md:text-6xl font-black mb-8 italic">
+                    特別価格 <span class="text-blue-600">?</span> 円
+                </div>
+                <div class="flex flex-col items-center gap-6">
+                    <a href="#" class="bg-medical-blue text-white w-full max-w-md py-6 rounded-full font-black text-xl shadow-xl hover:bg-blue-700 hover:-translate-y-1 transition-all">
+                        今すぐ無料体験に申し込む
+                    </a>
+                    <p class="text-xs text-slate-400">※ご予約は24時間オンラインで受付中。無理な勧誘は一切ございません。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 bg-white text-center text-slate-400 text-xs border-t border-slate-100">
+        <div class="mb-6 flex justify-center gap-2 items-center">
+            <div class="w-6 h-6 bg-medical-blue rounded flex items-center justify-center text-white font-black text-[10px]">S</div>
+            <span class="font-bold text-slate-800 tracking-widest">SLIM MEDICAL</span>
+        </div>
+        <p>&copy; 2024 SLIM Medical Body Design. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
